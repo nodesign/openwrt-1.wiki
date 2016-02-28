@@ -238,3 +238,10 @@ eth0.2    no private ioctls.
 
 root@OpenWrt:/# 
 ```
+
+## Proprieatry Ralink Driver
+WRTNode 2P uses mt76x8 proprietary diver module: https://github.com/WRTnode/openwrt/tree/master/package/wrtnode-wifi/ralink-wifi-mt76x8/modules
+
+Here is more info:
+https://dev.openwrt.org/ticket/21483#comment:8
+
