@@ -177,7 +177,64 @@ root@OpenWrt:/#
 ```
 
 And `iwpriv` is described here: https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
-> iwpriv
-> It is used to manipulate parameters and setting of the Wireless Extension specific to each driver (as opposed to iwconfig which deals with generic ones).
-> 
-> Without any argument, iwpriv lists the available private commands available on each interface, and the parameters that they require. Using this information, the user may apply those interface specific commands on the specified interface.
+```
+iwpriv
+It is used to manipulate parameters and setting of the Wireless Extension specific to each driver (as opposed to iwconfig which deals with generic ones).
+
+Without any argument, iwpriv lists the available private commands available on each interface, and the parameters that they require. Using this information, the user may apply those interface specific commands on the specified interface.
+```
+
+WRTNode `iwlpriv`:
+```
+root@OpenWrt:/# iwpriv
+eth0.1    no private ioctls.
+
+lo        no private ioctls.
+
+ra0       Available private ioctls :
+          set              (8BE2) : set 1536 char  & get   0      
+          show             (8BF1) : set 1024 char  & get   0      
+          get_site_survey  (8BED) : set   0       & get 1024 char 
+          set_wsc_oob      (8BF9) : set 1024 char  & get 1024 char 
+          get_mac_table    (8BEF) : set 1024 char  & get 1024 char 
+          e2p              (8BE7) : set 1024 char  & get 1024 char 
+          bbp              (8BE3) : set 1024 char  & get 1024 char 
+          mac              (8BE5) : set 1024 char  & get 1024 char 
+          rf               (8BF3) : set 1024 char  & get 1024 char 
+          get_ba_table     (8BF6) : set 1024 char  & get 1024 char 
+          stat             (8BE9) : set 1024 char  & get 1024 char 
+
+apcli1    Available private ioctls :
+          set              (8BE2) : set 1536 char  & get   0      
+          show             (8BF1) : set 1024 char  & get   0      
+          get_site_survey  (8BED) : set   0       & get 1024 char 
+          set_wsc_oob      (8BF9) : set 1024 char  & get 1024 char 
+          get_mac_table    (8BEF) : set 1024 char  & get 1024 char 
+          e2p              (8BE7) : set 1024 char  & get 1024 char 
+          bbp              (8BE3) : set 1024 char  & get 1024 char 
+          mac              (8BE5) : set 1024 char  & get 1024 char 
+          rf               (8BF3) : set 1024 char  & get 1024 char 
+          get_ba_table     (8BF6) : set 1024 char  & get 1024 char 
+          stat             (8BE9) : set 1024 char  & get 1024 char 
+
+eth0      no private ioctls.
+
+apcli0    Available private ioctls :
+          set              (8BE2) : set 1536 char  & get   0      
+          show             (8BF1) : set 1024 char  & get   0      
+          get_site_survey  (8BED) : set   0       & get 1024 char 
+          set_wsc_oob      (8BF9) : set 1024 char  & get 1024 char 
+          get_mac_table    (8BEF) : set 1024 char  & get 1024 char 
+          e2p              (8BE7) : set 1024 char  & get 1024 char 
+          bbp              (8BE3) : set 1024 char  & get 1024 char 
+          mac              (8BE5) : set 1024 char  & get 1024 char 
+          rf               (8BF3) : set 1024 char  & get 1024 char 
+          get_ba_table     (8BF6) : set 1024 char  & get 1024 char 
+          stat             (8BE9) : set 1024 char  & get 1024 char 
+
+br-lan    no private ioctls.
+
+eth0.2    no private ioctls.
+
+root@OpenWrt:/# 
+```
