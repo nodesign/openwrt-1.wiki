@@ -177,9 +177,7 @@ root@OpenWrt:/#
 ```
 
 And `iwpriv` is described here: https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
-```
-iwpriv
-It is used to manipulate parameters and setting of the Wireless Extension specific to each driver (as opposed to iwconfig which deals with generic ones).
-
-Without any argument, iwpriv lists the available private commands available on each interface, and the parameters that they require. Using this information, the user may apply those interface specific commands on the specified interface.
-```
+> iwpriv
+> It is used to manipulate parameters and setting of the Wireless Extension specific to each driver (as opposed to iwconfig which deals with generic ones).
+> 
+> Without any argument, iwpriv lists the available private commands available on each interface, and the parameters that they require. Using this information, the user may apply those interface specific commands on the specified interface.
