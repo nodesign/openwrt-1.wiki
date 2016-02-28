@@ -147,3 +147,39 @@ config wifi-iface
 
 root@OpenWrt:/# 
 ```
+
+According to the WRTNode wiki: http://wiki.wrtnode.com/index.php?title=Starting
+```
+root@OpenWrt:~# aps
+'aps' is a WRTnode customized command which scans the WiFi SSIDs available in your area.
+```
+
+`aps` uses `iwpriv`:
+```
+root@OpenWrt:/# cat /usr/bin/aps
+#noel@wrtnode.com
+
+
+
+#!/bin/sh
+
+clear
+echo "WRTnode AP scaner."
+echo "Begin scaning APs, pls wait..."
+iwpriv ra0 set SiteSurvey=1
+
+sleep 1
+
+echo "Finished."
+echo "APs available are..."
+iwpriv ra0 get_site_survey
+root@OpenWrt:/# 
+```
+
+And `iwpriv` is described here: https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
+```
+iwpriv
+It is used to manipulate parameters and setting of the Wireless Extension specific to each driver (as opposed to iwconfig which deals with generic ones).
+
+Without any argument, iwpriv lists the available private commands available on each interface, and the parameters that they require. Using this information, the user may apply those interface specific commands on the specified interface.
+```
