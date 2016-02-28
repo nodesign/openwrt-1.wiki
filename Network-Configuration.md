@@ -117,3 +117,33 @@ ra0       Link encap:Ethernet  HWaddr 64:51:7E:80:3E:B2
 
 root@OpenWrt:/# 
 ```
+
+And wireless:
+```
+root@OpenWrt:/# cat /etc/config/wireless 
+config wifi-device  ra0
+        option type     ralink
+        option mode     9
+        option channel  auto
+        option txpower 100
+        option ht       20
+        option country US
+
+# REMOVE THIS LINE TO ENABLE WIFI:
+        option disabled 0
+
+config wifi-iface
+        option device   ra0
+        option network  lan
+        option mode     ap
+        option ssid     WRTnode2P_3EB2
+        option encryption psk2
+        option key 12345678
+        option ApCliEnable '1'
+        option ApCliSsid 'aAP'
+        option ApCliAuthMode 'WPA2PSK'
+        option ApCliEncrypType 'AES'
+        option ApCliPassWord '87654321'
+
+root@OpenWrt:/# 
+```
